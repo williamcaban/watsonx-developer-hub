@@ -1,4 +1,4 @@
-# The Agentic SQL RAG template with `WatsonxSQLDatabaseToolkit`  
+# The Agentic SQL RAG template  
 
 Table of contents:  
 - [Introduction](#introduction)  
