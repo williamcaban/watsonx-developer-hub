@@ -1,0 +1,5 @@
+{"question": "What are all the tables available in the database?", "ground_truth": "The database contains tables for tracking business data including customers, orders, products, and related information."}
+{"question": "Show me the top 5 customers by revenue", "ground_truth": "The top customers should be retrieved by calculating total revenue per customer and ordering by revenue descending with a limit of 5.", "contexts": ["SELECT customer_id, customer_name, SUM(order_total) as revenue FROM customers JOIN orders USING(customer_id) GROUP BY customer_id ORDER BY revenue DESC LIMIT 5"]}
+{"question": "How many orders were placed in the last month?", "ground_truth": "The count should include all orders where the order_date is within the last 30 days from the current date."}
+{"question": "What is the average order value?", "ground_truth": "The average should be calculated across all orders in the orders table using the order_total or price column."}
+{"question": "List all products with price greater than 100", "ground_truth": "Products should be filtered by price > 100 and returned with relevant product details like name, price, and category."}
